@@ -58,6 +58,7 @@ These won’t go viral — but they compound over time via SEO.
 * LaunchBoard – [https://launchboard.io/](https://launchboard.io/)
 * LaunchDirectories – [https://launchdirectories.com/](https://launchdirectories.com/)
 * LaunchUrApp – [https://launchurapp.com/](https://launchurapp.com/)
+* Startup Buffer – [https://startupbuffer.com/](https://startupbuffer.com/)
 * LaunchingNext – [https://launchingnext.com/](https://launchingnext.com/)
 * SpeedLaunch – [https://speedlaunch.io/](https://speedlaunch.io/)
 
