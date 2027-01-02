@@ -42,6 +42,7 @@ Best for early feedback, beta traction, and repeat visibility.
 * [EarlyHunt](https://earlyhunt.com) – A launch platform focused on early-stage startups and getting initial traction.
 * [MakerHunt](https://makerhunt.io) – A curated space for makers to launch and explore new products.
 * [SideHunt](https://sidehunt.io) – A discovery platform for side projects and indie hacker creations.
+* [SponsorRadar](https://www.sponsorradar.io) – Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking.
 
 ---
 
